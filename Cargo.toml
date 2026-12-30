@@ -1,0 +1,21 @@
+[package]
+name = "discord-stoat-relay"
+version = "0.1.0"
+edition = "2021"
+description = "Two-way Discord <-> Stoat.chat message, media, and forum thread relay with masquerade and automatic ffmpeg video compression"
+
+[dependencies]
+eframe = "0.31"
+egui = "0.31"
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "multipart", "rustls-tls", "stream"] }
+tokio-tungstenite = { version = "0.26", features = ["rustls-tls-webpki-roots"] }
+futures-util = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+image = { version = "0.25", default-features = false, features = ["png"] }
+chrono = { version = "0.4", features = ["serde"] }
+directories = "6"
+uuid = { version = "1", features = ["v4", "serde"] }
+tempfile = "3"
+url = "2"
